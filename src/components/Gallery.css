@@ -1,0 +1,32 @@
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+.photo-thumb {
+  background: #f7f7f7;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #0002;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+.photo-thumb:hover {
+  transform: scale(1.05);
+}
+.photo-thumb img {
+  width: 100%;
+  display: block;
+}
+.photo-title {
+  padding: 10px;
+  font-size: 0.95em;
+  text-align: center;
+  word-break: break-word;
+}
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

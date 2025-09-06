@@ -1,0 +1,18 @@
+.modal-backdrop {
+  position: fixed;
+  left: 0; right: 0; top: 0; bottom: 0;
+  background: #0009;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px #0004;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: auto;
+  padding: 30px;
+}
